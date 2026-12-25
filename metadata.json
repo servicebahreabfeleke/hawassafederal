@@ -1,0 +1,6 @@
+{
+  "name": "Hawassa Traffic Penalty Portal",
+  "description": "Modernized municipal traffic penalty, Schedule B fine calculation, and Telebirr/CBE settlement demo for Hawassa City Administration, Sidama Region.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
